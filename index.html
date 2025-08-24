@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web Design & Development Course</title>
+  <style>
+    /* Reset default margin & padding */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      height: 100vh;
+      background: url("https://plus.unsplash.com/premium_photo-1663100722417-6e36673fe0ed?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8Y29kaW5nfGVufDB8fDB8fHww") no-repeat center center/cover;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: flex-start;
+      padding: 50px;
+    }
+
+    .container {
+      max-width: 600px;
+      background: rgba(0,0,0,0.6);
+      padding: 20px;
+      border-radius: 12px;
+    }
+
+    h1 {
+      font-size: 48px;
+      line-height: 1.2;
+    }
+
+    h1 span {
+      color: orange;
+    }
+
+    p {
+      margin: 20px 0;
+      font-size: 16px;
+      line-height: 1.6;
+    }
+    a{
+      color:blue;
+      text-decoration:none;
+    }
+
+    .btn, .cta {
+      display: inline-block;
+      background: orange;
+      color: black;
+      padding: 12px 25px;
+      border-radius: 5px;
+      font-weight: bold;
+      text-decoration: none;
+      transition: 0.3s ease;
+      cursor: pointer;
+      border: none;
+    }
+
+    .btn:hover, .cta:hover {
+      background: #e69500;
+      transform: scale(1.05);
+    }
+
+    /* Course Stats Section */
+    .course-stats {
+      margin-top: 20px;
+      padding: 15px;
+      background: rgba(0,0,0,0.6);
+      border-radius: 12px;
+      color: #fff;
+      font-size: 1rem;
+      line-height: 1.6;
+    }
+
+    .course-stats p {
+      margin: 8px 0;
+      display: flex;
+      align-items: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Hero Section -->
+    <h1>Web Development Course</h1>
+    <p>
+      Grow your skills, grow your career — learn with us, build with us.
+      Join us in the exciting world of programming and turn your ideas into reality.
+      Unlock the world of endless possibilities — Learn to code and shape the digital future with us.
+    </p>
+    <a href="#" class="btn" onclick="joinUs()">JOIN US</a>
+    <p> visit <u><a href="https://www.coursera.org" target="_blank"> website </a></u>to know more!</p>
+
+    <!-- New Course Stats Section -->
+    <div class="course-stats">
+      <p>👨‍🎓 <strong>89,115</strong> Learners already enrolled</p>
+      <p>⏳ <strong>4-5 Hours</strong> Average Duration</p>
+      <p>🎓 <strong>Certificate Included</strong> (CPD Accredited)</p>
+    </div>
+  </div>
+
+  <script>
+    function joinUs() {
+      alert("🎉 Thanks for showing interest in our Web Design & Development Course!");
+    }
+  </script>
+</body>
+</html>
